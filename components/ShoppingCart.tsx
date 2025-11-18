@@ -9,7 +9,7 @@ import { Label } from './ui/label';
 import { ImageWithFallback } from './figma/ImageWithFallback';
 import { Product } from './ProductCard';
 import { motion, AnimatePresence } from 'motion/react';
-import { toast } from 'sonner@2.0.3';
+import { toast } from 'sonner';
 import { MpesaSTKPush } from './MpesaSTKPush';
 
 export interface CartItem extends Product {
